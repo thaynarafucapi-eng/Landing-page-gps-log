@@ -24,7 +24,7 @@ const venues = ['Lojas', 'Shopping centers', 'Atacadões', 'Drogarias', 'Outros 
 <section class="section section--dark posit" id="positivacao" aria-labelledby="posit-title">
   <div class="container">
     <div class="posit__top">
-      <div class="posit__intro">
+      <div class="posit__intro reveal">
         <p class="eyebrow">Logística promocional em pontos de venda</p>
         <h2 id="posit-title">Positivação e negativação completas, do depósito ao ponto de venda</h2>
         <p class="lead">
@@ -44,7 +44,7 @@ const venues = ['Lojas', 'Shopping centers', 'Atacadões', 'Drogarias', 'Outros 
         </div>
       </div>
 
-      <figure class="posit__photo">
+      <figure class="posit__photo reveal">
         <Photo
           src={photos.positivacaoDestaque.src}
           alt={photos.positivacaoDestaque.alt}
@@ -59,11 +59,11 @@ const venues = ['Lojas', 'Shopping centers', 'Atacadões', 'Drogarias', 'Outros 
       </figure>
     </div>
 
-    <h3 class="posit__steps-title">Como funciona a operação</h3>
+    <h3 class="posit__steps-title reveal">Como funciona a operação</h3>
     <div class="flow">
       {
         groups.map((g) => (
-          <div class="flow__group">
+          <div class="flow__group reveal">
             <span class="flow__icon">
               <Icon name={g.icon} size={26} />
             </span>
@@ -74,11 +74,11 @@ const venues = ['Lojas', 'Shopping centers', 'Atacadões', 'Drogarias', 'Outros 
       }
     </div>
 
-    <h3 class="posit__steps-title">Operações realizadas pela GPSLOG</h3>
+    <h3 class="posit__steps-title reveal">Operações realizadas pela GPSLOG</h3>
     <ul class="works">
       {
         pdvGallery.map((w) => (
-          <li class:list={['works__item', w.wide && 'works__item--wide']}>
+          <li class:list={['works__item', 'reveal', w.wide && 'works__item--wide']}>
             <Picture
               src={w.src}
               alt={w.alt}

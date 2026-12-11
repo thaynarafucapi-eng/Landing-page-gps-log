@@ -21,7 +21,7 @@ const pillars = [
 
 <section class="section section--muted" id="estrutura" aria-labelledby="estrutura-title">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">Nossa estrutura</p>
       <h2 id="estrutura-title">Estrutura real, em Manaus, pronta para a sua operação</h2>
       <p class="lead">
@@ -29,7 +29,7 @@ const pillars = [
       </p>
     </div>
 
-    <ul class="pillars">
+    <ul class="pillars reveal">
       {
         pillars.map((p) => (
           <li>
@@ -43,7 +43,7 @@ const pillars = [
     <ul class="gallery">
       {
         gallery.map((g) => (
-          <li class:list={['gallery__item', g.span && `gallery__item--${g.span}`]}>
+          <li class:list={['gallery__item', 'reveal', g.span && `gallery__item--${g.span}`]}>
             <Photo
               src={g.src}
               alt={g.alt}
@@ -59,7 +59,7 @@ const pillars = [
       }
     </ul>
 
-    <div class="local">
+    <div class="local reveal">
       <div class="local__info">
         <h3>Onde estamos</h3>
         <address>

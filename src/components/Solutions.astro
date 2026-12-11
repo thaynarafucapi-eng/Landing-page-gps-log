@@ -90,7 +90,7 @@ const cards: Card[] = [
 
 <section class="section section--muted" id="solucoes" aria-labelledby="solucoes-title">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head reveal">
       <p class="eyebrow">Nossas soluções</p>
       <h2 id="solucoes-title">Do transporte à positivação no ponto de venda</h2>
       <p class="lead">
@@ -101,7 +101,7 @@ const cards: Card[] = [
     <ul class="cards">
       {
         cards.map((c) => (
-          <li class:list={['card', c.featured && 'card--featured']}>
+          <li class:list={['card', 'reveal', c.featured && 'card--featured']}>
             {c.featured && (
             <Photo
               src={c.photo.src}
@@ -136,7 +136,7 @@ const cards: Card[] = [
       }
     </ul>
 
-    <details class="all">
+    <details class="all reveal">
       <summary class="all__title">
         <span>Ver todos os nossos 16 serviços</span>
         <Icon name="arrow" size={18} class="all__chevron" />

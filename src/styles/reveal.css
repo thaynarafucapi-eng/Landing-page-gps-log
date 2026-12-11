@@ -1,0 +1,14 @@
+/* Revelação ao rolar. O estado escondido só existe quando o JS marca <html class="js-reveal">;
+   sem JS (ou com prefers-reduced-motion) o conteúdo fica sempre visível. */
+.js-reveal .reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.js-reveal .reveal.visible {
+  opacity: 1;
+  transform: none;
+}

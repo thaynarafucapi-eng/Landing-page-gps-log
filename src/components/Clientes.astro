@@ -11,8 +11,8 @@ const list = clients.list;
   clients.showClients && list.length > 0 && (
     <section class="clientes" id="clientes" aria-labelledby="clientes-title">
       <div class="container">
-        <h2 id="clientes-title" class="clientes__title">Empresas que trabalham com a GPSLOG</h2>
-        <ul class="logos">
+        <h2 id="clientes-title" class="clientes__title reveal">Empresas que trabalham com a GPSLOG</h2>
+        <ul class="logos reveal">
           {list.map((c) => (
             <li>
               {c.logo ? (
